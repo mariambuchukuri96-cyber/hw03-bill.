@@ -29,12 +29,12 @@ console.log(Number("ten"));
 
 //Nan appears because "ten" cannot be converted a number.
 
-console.log("Bill:", bill);
-console.log("Friends:", friends);
-console.log("Each friend pays:", share);
-console.log("Leftover:", leftover);
-console.log("Is even:", isEven);
-console.log("Is odd;", isOdd);
-console.log("Can everyone pay:", canPay);
-console.log("Is bill correct:", isBillCorrect);
+console.log("Bill", bill);
+console.log("Friends", friends);
+console.log("Each friend pays", share);
+console.log("Leftover", leftover);
+console.log("Is even", isEven);
+console.log("Is odd", isOdd);
+console.log("Can everyone pay", canPay);
+console.log("Is bill correct", isBillCorrect);
 
